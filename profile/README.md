@@ -28,6 +28,10 @@
 |---|---|---|
 | ![Схема зала](images/forma-mesta.png) | ![Электронный билет](images/forma-bilet.png) | ![Панель организатора](images/forma-organizator.png) |
 
+**Видеообзор**
+
+https://github.com/user-attachments/assets/158df26f-3a4e-4918-ad50-daa0dee2e4da
+
 ### Север: подбор и бронирование туров
 
 ![Север, главная страница](images/sever-glavnaya.png)
@@ -44,6 +48,10 @@
 | Каталог | Программа тура | Личный кабинет |
 |---|---|---|
 | ![Каталог туров](images/sever-marshruty.png) | ![Программа тура](images/sever-programma.png) | ![Личный кабинет](images/sever-kabinet.png) |
+
+**Видеообзор**
+
+https://github.com/user-attachments/assets/2f5b22f4-bb48-4e4f-a831-628cb6ba0cf8
 
 ### VELORE: аренда премиальных автомобилей
 
